@@ -1,0 +1,26 @@
+{
+  "name": "bella-bank-tests",
+  "version": "1.0.0",
+  "description": "Playwright test suite for Bella Bank mock fintech app",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test specs/auth.spec.ts",
+    "test:wallet": "playwright test specs/wallet.spec.ts",
+    "test:transfer": "playwright test specs/transfer.spec.ts",
+    "test:transactions": "playwright test specs/transactions.spec.ts",
+    "test:settings": "playwright test specs/settings.spec.ts",
+    "test:api": "playwright test specs/api.spec.ts",
+    "test:edge": "playwright test specs/edge-cases.spec.ts",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:ci": "playwright test --reporter=github"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.4.0"
+  }
+}
