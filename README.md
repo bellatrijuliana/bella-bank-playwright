@@ -1,5 +1,7 @@
 # Bella Bank — QA Portfolio Project
 
+![Playwright Tests](https://github.com/bellatrijuliana/bella-bank-playwright/actions/workflows/playwright.yml/badge.svg)
+
 ## Test Report
 
 ![Test Report](docs/test-report.png)
